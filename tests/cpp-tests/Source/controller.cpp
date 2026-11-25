@@ -29,6 +29,7 @@ public:
 #if defined(AX_ENABLE_EXT_EFFEKSEER)
 #    pragma message("The optional extension Effekseer is enabled.")
         addTest("Particles(Effekseer)", []() { return new EffekseerTests(); });
+        addTest("AX3 Visual", []() { return new VisualTests(); });
 #endif
         addTest("Scene3D", []() { return new Scene3DTests(); });
 #if AX_ENABLE_EXT_IMGUI

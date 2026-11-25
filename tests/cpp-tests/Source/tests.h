@@ -39,6 +39,7 @@
 
 #if defined(AX_ENABLE_EXT_EFFEKSEER)
 #    include "EffekseerTest/EffekseerTest.h"
+#    include "EffekseerTest/VisualTest.h"
 #endif
 
 // sort them alphabetically. thanks

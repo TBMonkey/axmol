@@ -437,7 +437,8 @@ list(APPEND GAME_SOURCE
 
 if(AX_ENABLE_EXT_EFFEKSEER)
   list(APPEND GAME_HEADER Source/EffekseerTest/EffekseerTest.h)
-  list(APPEND GAME_SOURCE Source/EffekseerTest/EffekseerTest.cpp Source/EffekseerTest/EffekseerModelTest.cpp)
+  list(APPEND GAME_SOURCE Source/EffekseerTest/EffekseerTest.cpp Source/EffekseerTest/EffekseerModelTest.cpp
+       Source/EffekseerTest/VisualTest.cpp)
 endif()
 
 if(AX_ENABLE_VR)
